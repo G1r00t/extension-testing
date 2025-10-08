@@ -67,8 +67,8 @@ class QinaApp:
         self.monitoring_active = False
         self.api_endpoint = "http://localhost:8080/api/blahblah"  # Placeholder API
         self.branch_scan_api = "https://qa.clouddefenseai.com/api/ide/scan/branch"
-        self.api_key = "1c1a0e51-c058-4f82-90d9-a418d7e00e60"
-        self.team_id = "624799680"
+        self.api_key = ""
+        self.team_id = ""
         self.git_repo_info = self.detect_git_repo()
         self.setup_tmp_directory()
         
